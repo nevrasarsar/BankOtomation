@@ -22,10 +22,7 @@ namespace banka_otomasyon
         {
             return 0m;
         }
-        public override string BilgiOzeti()
-        {
-            return base.BilgiOzeti() + $" | Vergi No: {VergiNo} | Şirket: {SirketAdi}";
-        }
+        public override string BilgiOzeti => base.BilgiOzeti + $" | Şirket: {SirketAdi}";
 
     }
 }

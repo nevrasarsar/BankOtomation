@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("banka_otomasyon")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac666cd051af17629975c502dc2d652de53d961d")]
 [assembly: System.Reflection.AssemblyProductAttribute("banka_otomasyon")]
 [assembly: System.Reflection.AssemblyTitleAttribute("banka_otomasyon")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

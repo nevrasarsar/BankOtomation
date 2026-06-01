@@ -1,0 +1,17 @@
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.AnaForm.resources
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.csproj.GenerateResource.cache
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.AssemblyInfoInputs.cache
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.AssemblyInfo.cs
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.csproj.CoreCompileInputs.cache
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.sourcelink.json
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\bin\Debug\net10.0-windows\banka_otomasyon.exe
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\bin\Debug\net10.0-windows\banka_otomasyon.deps.json
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\bin\Debug\net10.0-windows\banka_otomasyon.runtimeconfig.json
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\bin\Debug\net10.0-windows\banka_otomasyon.dll
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\bin\Debug\net10.0-windows\banka_otomasyon.pdb
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.dll
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\refint\banka_otomasyon.dll
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.pdb
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\banka_otomasyon.genruntimeconfig.cache
+C:\Users\nevra\source\repos\banka_otomasyon\banka_otomasyon\obj\Debug\net10.0-windows\ref\banka_otomasyon.dll

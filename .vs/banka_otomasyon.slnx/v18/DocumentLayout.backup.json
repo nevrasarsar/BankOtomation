@@ -3,8 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{AE90477A-27B9-4E01-9C8D-4BD02262DF29}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{AE90477A-27B9-4E01-9C8D-4BD02262DF29}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\anaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\anaform.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\bireyselmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\bireyselmusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\ticarimusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\ticarimusteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\musteri.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\banka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\banka.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\islem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\islem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\vadesizhesap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\vadesizhesap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\hesap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\hesap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|c:\\users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{6F73C0D9-3F67-1B11-FD19-B4F670449C9A}|banka_otomasyon\\banka_otomasyon.csproj|solutionrelative:banka_otomasyon\\anaform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -14,23 +54,157 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 1,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Form1.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Form1.cs",
-              "RelativeDocumentMoniker": "banka_otomasyon\\Form1.cs",
-              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Form1.cs [Design]",
-              "RelativeToolTip": "banka_otomasyon\\Form1.cs [Design]",
+              "DocumentIndex": 1,
+              "Title": "AnaForm.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\AnaForm.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.cs",
+              "RelativeToolTip": "banka_otomasyon\\AnaForm.cs",
+              "ViewState": "AgIAACcBAAAAAAAAAAAAADQBAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-30T10:59:36.515Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-06-01T17:52:09.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AnaForm.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.Designer.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\AnaForm.Designer.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.Designer.cs*",
+              "RelativeToolTip": "banka_otomasyon\\AnaForm.Designer.cs*",
+              "ViewState": "AgIAAHABAAAAAAAAAAAAwH8BAABJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:51:32.998Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BireyselMusteri.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\BireyselMusteri.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\BireyselMusteri.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\BireyselMusteri.cs",
+              "RelativeToolTip": "banka_otomasyon\\BireyselMusteri.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:03:40.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Program.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\Program.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Program.cs",
+              "RelativeToolTip": "banka_otomasyon\\Program.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:53:49.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AnaForm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\AnaForm.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\AnaForm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "banka_otomasyon\\AnaForm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:39:13.039Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Banka.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Banka.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\Banka.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Banka.cs",
+              "RelativeToolTip": "banka_otomasyon\\Banka.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAcwDUAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:23:05.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Islem.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Islem.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\Islem.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Islem.cs",
+              "RelativeToolTip": "banka_otomasyon\\Islem.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA0wCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-01T17:21:21.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "TicariMusteri.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\TicariMusteri.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\TicariMusteri.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\TicariMusteri.cs",
+              "RelativeToolTip": "banka_otomasyon\\TicariMusteri.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAADwvxgAAABZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:03:55.58Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Musteri.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Musteri.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\Musteri.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Musteri.cs",
+              "RelativeToolTip": "banka_otomasyon\\Musteri.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAywB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:03:27.55Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Hesap.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Hesap.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\Hesap.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\Hesap.cs",
+              "RelativeToolTip": "banka_otomasyon\\Hesap.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA/wB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:04:20.331Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "VadesizHesap.cs",
+              "DocumentMoniker": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\VadesizHesap.cs",
+              "RelativeDocumentMoniker": "banka_otomasyon\\VadesizHesap.cs",
+              "ToolTip": "C:\\Users\\nevra\\source\\repos\\banka_otomasyon\\banka_otomasyon\\VadesizHesap.cs",
+              "RelativeToolTip": "banka_otomasyon\\VadesizHesap.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAUwDQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T11:04:38.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
             }
           ]
         }

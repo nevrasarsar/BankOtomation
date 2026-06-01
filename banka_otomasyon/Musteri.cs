@@ -23,9 +23,7 @@ namespace banka_otomasyon
         public abstract string MusteriTipi { get; }
         public abstract decimal HavaleUcretiHesapla(decimal tutar);
 
-        public virtual string BilgiOzeti()
-        {
-            return $"{MusteriNo} - {Ad} {Soyad} ({MusteriTipi})";
-        }
+        public virtual string BilgiOzeti => $"{MusteriNo} - {Ad} {Soyad} ({MusteriTipi})";
+
     }
 }

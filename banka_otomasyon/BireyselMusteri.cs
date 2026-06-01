@@ -15,7 +15,7 @@ namespace banka_otomasyon
         }
 
         public override string MusteriTipi => "Bireysel";
-
+        public override string BilgiOzeti => base.BilgiOzeti + $" | T.C. No: {TCKN}";
         public override decimal HavaleUcretiHesapla(decimal tutar)
         {
             return tutar * 0.02m;
